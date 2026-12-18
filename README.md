@@ -1,3 +1,4 @@
+consegue atualizar o meu git hub, o meu readme, que está assim agora:
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=poppins&weight=1500&size=24&letterSpacing=5px&pause=1500&color=8A2BE2&width=435&lines=Bem+Vindo+ao+meu+GitHub!)](https://git.io/typing-svg)
@@ -5,7 +6,7 @@
 <br>
 
 
-👨‍💻 Pedro Henrique | 18 anos <br>
+👨‍💻 Pedro Henrique | 19 anos <br>
 </div>
 
 <div align="left">
@@ -21,57 +22,9 @@ Atualmente cursando dupla certificação em Análise e Desenvolvimento de Sistem
 
 
   ### 🤖 Linguagens e Tecnologias:
-
-<img 
-    align="left" 
-    alt="C"
-    width="80px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" 
-/>
-
-<img 
-  align="left" 
-  alt="CSS"
-  width="80" 
-  src="https://github.com/user-attachments/assets/9e952d8b-7a5d-499b-a22e-6851cdbcb53e" 
-/>
-
-
-<img 
-  align="left"  
-  alt="HTML" 
-  width="80" 
-  src="https://github.com/user-attachments/assets/f8ae8891-c383-4840-bec9-c2b1ec4c213a" 
-/>
-
-<img 
-  align="left" 
-  alt="Python" 
-  width="80" 
-  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
-/>
-
-
-<img 
-  align="left" 
-  alt="Arduino" 
-  width="80" 
-  src="https://github.com/user-attachments/assets/bef3df67-e97e-486f-8b00-9721a9da348d"
-/>
-
-<img 
-  align="left" 
-  alt="Vscode" 
-  width="80" 
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" 
-/>
-
-<img 
-    align="center" 
-    alt="JavaScript" 
-    width="80px" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
+<div align="center"> 
+<img width="60" height="60" src="https://img.icons8.com/color/48/java-coffee-cup-logo--v1.png" alt="java-coffee-cup-logo--v1"/> <img alt="Spring Boot" title="Spring Boot" width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" /> <img alt="Angular" title="Angular" width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" /> <img alt="JavaScript" title="JavaScript" width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />  <img alt="PostgreSQL" title="PostgreSQL" width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" /> <img width="60" height="60" src="https://img.icons8.com/color/48/amazon-web-services.png" alt="amazon-web-services"/> <img alt="HTML5" title="HTML5" width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />  <img alt="CSS3" title="CSS3" width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />  <img alt="C" title="C" width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" /> <img alt="Python" title="Python" width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" /> <img alt="Arduino" title="Arduino" width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original.svg" />  <img alt="Git" title="Git" width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />  <img alt="VS Code" title="VS Code" width="60" height="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
+</div>
 
 <br>
 
@@ -82,6 +35,8 @@ Atualmente cursando dupla certificação em Análise e Desenvolvimento de Sistem
       height="200" 
       src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroKleinhans&theme=gotham&layout=compact&custom_title=Tecnologias&langs_count=9" 
   />
+
+
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=PedroKleinhans&theme=midnight-purple&locale=pt_BR&date_format=n%2Fj%5B%2FY%5D)](https://git.io/streak-stats)
 
@@ -110,5 +65,3 @@ Atualmente cursando dupla certificação em Análise e Desenvolvimento de Sistem
 </a>
 
 </div>
-
-
